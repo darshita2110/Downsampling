@@ -1,0 +1,15 @@
+# Kartavya_BS - CHBS (Concrete selector) + two-stage DRL band selection. Python >= 3.10.
+numpy>=1.26
+scipy>=1.11            # .mat files, paired t-tests
+pandas>=2.0
+scikit-learn>=1.4      # SVM / KNN / RF evaluation
+scikit-image>=0.22     # Canny edges (DRL stage 1), resampling of Sentinel-2 bands
+matplotlib>=3.8
+torch>=2.0             # both algorithms; the CPU build is enough
+
+# optional, only for these input formats
+tifffile>=2023.1       # plain TIFF bands (used when rasterio is absent)
+pillow>=10.0           # only to recognise / refuse rendered PNG/JPG inputs
+# rasterio>=1.3        # GeoTIFF with georeferencing, Sentinel-2 .jp2
+# h5py>=3.9            # MATLAB v7.3 .mat files
+# spectral>=0.23       # ENVI .hdr cubes
